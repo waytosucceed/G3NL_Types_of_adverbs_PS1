@@ -1,0 +1,169 @@
+{
+  "heading": "Type of Adverbs",
+  "topics": [
+    {
+      "heading": "Type of Adverbs",
+      "questions": [
+  {
+    "questionNo": 1,
+    "question": "In the sentence \"The cat crept silently across the room,\" the word \"silently\" is an adverb of _____.",
+    "options": [{ "text": "manner" }, { "text": "time" }, { "text": "place" }],
+    "answer": 0
+  },
+  {
+    "questionNo": 2,
+    "question": "Which of the following is an adverb of place?",
+    "options": [{ "text": "annually" }, { "text": "underneath" }, { "text": "quickly" }],
+    "answer": 1
+  },
+  {
+    "questionNo": 3,
+    "question": "Fill in the blank with the adverb of time.<br>She _____ practices yoga to maintain her flexibility.",
+    "options": [{ "text": "rarely" }, { "text": "loudly" }, { "text": "downstairs" }],
+    "answer": 0
+  },
+  {
+    "questionNo": 4,
+    "question": "Fill in the blank with the adverb of manner.<br>The children played _____ in the garden.",
+    "options": [{ "text": "yesterday" }, { "text": "loudly" }, { "text": "anywhere" }],
+    "answer": 1
+  },
+  {
+    "questionNo": 5,
+    "question": "Fill in the blank with the adverb of place.<br>The cat is sleeping _____ the couch.",
+    "options": [{ "text": "always" }, { "text": "under" }, { "text": "softly" }],
+    "answer": 1
+  },
+  {
+    "questionNo": 6,
+    "question": "Fill in the blank with the adverb of time.<br>She _____ arrives late to class.",
+    "options": [{ "text": "never" }, { "text": "clumsily" }, { "text": "slowly" }],
+    "answer": 0
+  },
+  {
+    "questionNo": 7,
+    "question": "Fill in the blank with the adverb of manner.<br>He _____ climbed the mountain.",
+    "options": [{ "text": "bravely" }, { "text": "daily" }, { "text": "outside" }],
+    "answer": 0
+  },
+  {
+    "questionNo": 8,
+    "question": "Fill in the blank with the adverb of place.<br>I'll meet you _____ the library.",
+    "options": [{ "text": "quietly" }, { "text": "inside" }, { "text": "tomorrow" }],
+    "answer": 1
+  },
+  {
+    "questionNo": 9,
+    "question": "Fill in the blank with the adverb of manner.<br>The train _____ departs at 7 AM.",
+    "options": [{ "text": "upstairs" }, { "text": "often" }, { "text": "punctually" }],
+    "answer": 2
+  },
+  {
+    "questionNo": 10,
+    "question": "Fill in the blank with the adverb of time.<br>She _____ goes for a morning jog.",
+    "options": [{ "text": "regularly" }, { "text": "downstairs" }, { "text": "eagerly" }],
+    "answer": 0
+  },
+  {
+    "questionNo": 11,
+    "question": "In the sentence \"She _____ completed the project,\" which adverb of manner best fits the blank?",
+    "options": [{ "text": "daily" }, { "text": "successfully" }, { "text": "upstairs" }],
+    "answer": 1
+  },
+  {
+    "questionNo": 12,
+    "question": "Which of the following is an adverb of place?",
+    "options": [{ "text": "annually" }, { "text": "underneath" }, { "text": "loudly" }],
+    "answer": 1
+  },
+  {
+    "questionNo": 13,
+    "question": "In the sentence \"I _____ visit my grandparents,\" which adverb of time best fits the blank?",
+    "options": [{ "text": "gently" }, { "text": "inside" }, { "text": "regularly" }],
+    "answer": 2
+  },
+  {
+    "questionNo": 14,
+    "question": "Which of the following is an adverb of manner?",
+    "options": [{ "text": "seldom" }, { "text": "underground" }, { "text": "enthusiastically" }],
+    "answer": 2
+  },
+  {
+    "questionNo": 15,
+    "question": "In the sentence \"I'll finish the project _____ I can,” the missing adverb is adverb of _____.",
+    "options": [
+      { "text": "as soon as, time" },
+      { "text": "soon, manner" },
+      { "text": "anywhere, place" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 16,
+    "question": "In the sentence \"She danced _____.” The missing adverb is adverb of _____.",
+    "options": [
+      { "text": "beautifully, time" },
+      { "text": "gracefully, manner" },
+      { "text": "quickly, place" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 17,
+    "question": "Which of the following is an adverb of manner?",
+    "options": [{ "text": "yesterday" }, { "text": "cautiously" }, { "text": "everywhere" }],
+    "answer": 1
+  },
+  {
+    "questionNo": 18,
+    "question": "In the sentence \"The book is _____ the shelf,\" which adverb of place best fits the blank?",
+    "options": [{ "text": "rarely" }, { "text": "on" }, { "text": "of" }],
+    "answer": 1
+  },
+  {
+    "questionNo": 19,
+    "question": "Which of the following is an adverb of time?",
+    "options": [{ "text": "softly" }, { "text": "downstairs" }, { "text": "occasionally" }],
+    "answer": 2
+  },
+  {
+    "questionNo": 20,
+    "question": "Which of the following is an adverb of place?",
+    "options": [{ "text": "quietly" }, { "text": "nearby" }, { "text": "always" }],
+    "answer": 1
+  },
+  {
+    "questionNo": 21,
+    "question": "Which sentence correctly uses the word “hideout”?",
+    "options": [
+      { "text": "The artist painted a beautiful hideout on the wall." },
+      { "text": "The children built a hideout in the woods using branches and leaves." },
+      { "text": "The teacher gave homework about the hideout of planets." }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 22,
+    "question": "What does the word “intercept” mean?",
+    "options": [
+      { "text": "To finish a game" },
+      { "text": "To send something faster" },
+      { "text": "To stop or catch something before it reaches its destination" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 23,
+    "question": "What does the word “escape” mean?",
+    "options": [
+      { "text": "To stay in one place safely" },
+      { "text": "To get away from a dangerous or unpleasant situation" },
+      { "text": "To visit a new place for fun" }
+    ],
+    "answer": 1
+  }
+]
+
+    }
+  ]
+}
